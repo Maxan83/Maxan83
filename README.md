@@ -7,10 +7,10 @@
   <table>
     <tr>
       <td valign="top" width="50%">
-        <img src="https://github-readme-stats-mu-mocha-99.vercel.app/api?username=Maxan83&theme=dark&show_icons=true&hide_border=true&count_private=true" alt="Maxan83's GitHub Stats" />
+        <img src="https://github-readme-stats.vercel.app/api?username=Maxan83&theme=dark&show_icons=true&hide_border=true&count_private=true" alt="Maxan83's GitHub Stats" />
       </td>
       <td valign="top" width="50%">
-        <img src="https://github-readme-stats-mu-mocha-99.vercel.app/api/top-langs/?username=Maxan83&theme=dark&layout=compact&hide_border=true" alt="Top Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maxan83&theme=dark&layout=compact&hide_border=true" alt="Top Languages" />
       </td>
     </tr>
   </table>
