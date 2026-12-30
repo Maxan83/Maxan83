@@ -1,6 +1,3 @@
-
-  <br>
-
   <h3>🛠️ Tools & Stack</h3>
 
   <p>
